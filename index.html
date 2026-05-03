@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase Support Assistant</title>
+<meta name="description" content="ShopEase AI-powered customer support chatbot for order tracking, refunds, shipping info, and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="chat-container">
+  <!-- Header -->
+  <div id="chat-header">
+    <div class="avatar">🤖</div>
+    <div class="header-info">
+      <h1>Support Assistant</h1>
+      <p>Online · ShopEase</p>
+    </div>
+  </div>
+
+  <!-- Messages -->
+  <div id="chat-messages">
+    <div class="welcome-msg">
+      <div class="emoji">👋</div>
+      <h2>Welcome to ShopEase Support</h2>
+      <p>Hi there! I'm here to help you with orders, refunds, shipping, and more. How can I assist you today?</p>
+    </div>
+  </div>
+
+  <!-- Quick Replies -->
+  <div id="quick-replies">
+    <button class="quick-btn" data-msg="Track Order" id="qr-track">📦 Track Order</button>
+    <button class="quick-btn" data-msg="Refund" id="qr-refund">💰 Refund</button>
+    <button class="quick-btn" data-msg="Shipping" id="qr-shipping">🚚 Shipping</button>
+    <button class="quick-btn" data-msg="Talk to Agent" id="qr-agent">🧑‍💼 Talk to Agent</button>
+  </div>
+
+  <!-- Input Area -->
+  <div id="input-area">
+    <textarea id="user-input" rows="1" placeholder="Type your message..." aria-label="Message input"></textarea>
+    <button id="send-btn" aria-label="Send message">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="22" y1="2" x2="11" y2="13"></line>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
